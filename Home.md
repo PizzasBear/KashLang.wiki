@@ -1,3 +1,3 @@
 Kash is an interpreted lisp like programming language, primarily intended for use as a shell and scripting language (a replacement of POSIX shell). It has no keywords at all, and all of the core functionality (e.g. `if`, `let`) follows the regular function calling rules and therefore is indistinguishable from user defined functions. Kash is special because it makes lisp simpler and easier.
 
-[View 'README' for installation](../).
+[View 'README' for installation guide](../).
