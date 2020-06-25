@@ -1,5 +1,6 @@
+# Kash
 [Home](https://github.com/PizzasBear/KashLang/wiki)
-# Learn Kash
+## Learn Kash
 [Function Calls](https://github.com/PizzasBear/KashLang/wiki/Function-Calls)
 
 [Data Types](https://github.com/PizzasBear/KashLang/wiki/Data-Types)
