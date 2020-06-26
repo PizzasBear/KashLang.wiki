@@ -6,3 +6,6 @@
 [Data Types](https://github.com/PizzasBear/KashLang/wiki/Data-Types)
 
 [Variables](https://github.com/PizzasBear/KashLang/wiki/Varaibles)
+
+[Scopes](https://github.com/PizzasBear/KashLang/wiki/Scopes)
+
