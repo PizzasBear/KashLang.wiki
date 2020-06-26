@@ -4,11 +4,11 @@ The `if` function takes a Boolean as the first argument, for the second argument
 fn 'f [['i int uint float]] {
     if $(i = 0) { # the first case, the condition is always evaluated
         println "i = 0"
-    } ${i = 1} { # the s
+    } ${i = 1} { # the second case condition and lambda
         println "i = 1"
-    } ${i = 2} {
+    } ${i = 2} { # the third case condition and lambda
         println "i = 2"
-    } {
+    } { # the else case lambda (not required)
         println "i is special and equals to" i
     }
 }
