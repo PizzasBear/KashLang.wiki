@@ -18,7 +18,7 @@ You may notice that `a` was called as a function at the end of that scope. This 
 
 
 Output:
-He
+Return function from scope
 ```
 
 ## Math Scopes
