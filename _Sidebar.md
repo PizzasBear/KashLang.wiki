@@ -11,3 +11,4 @@
 
 - [Lambdas](https://github.com/PizzasBear/KashLang/wiki/Lambdas)
 
+- [Control Flow](https://github.com/PizzasBear/KashLang/wiki/Control-Flow)
