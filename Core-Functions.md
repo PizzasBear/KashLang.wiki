@@ -2,7 +2,7 @@ function | arguments | behavior
 :--|:--|:--
 `let` | `[['name str] 'val]` | Defines a variable with the name `name` and value `val`.
 `set` | `[['name str] 'val]` | Assigns `val` to the variable with the name `name`.
-`if` | `[['cond bool] ['case lambda] 'etc]` | The `if` expression is discussed in [Control Flow]().
+`if` | `[['cond bool] ['case lambda] 'etc]` | The `if` expression is discussed in [Control Flow](https://github.com/PizzasBear/KashLang/wiki/Control-Flow).
 `into` | `[['t type] 'val]` | Converts `val` into type `t`.
 `ret` | `['val]` | Returns `val` from a lambda.
 `println` | `['etc]` | Prints the values in `etc` separated by space to the terminal, adds a new line at the end.
@@ -12,7 +12,7 @@ function | arguments | behavior
 `idx` | `[['l list str] ['i int uint]]` | Indexes `l` with `i`.
 `lam` | `[['custom list] ['l lambda]]` | Customizes lambda `l` with `custom`.
 `fn` | `[['name str] ['custom list] ['l lambda]]` | Defines a variable with the name `name` and the value of the customized lambda `l` with `custom`.
-`while` | `[['cond lambda] ['rep lambda]]` | The `while` expression is discussed in [Control Flow]().
+`while` | `[['cond lambda] ['rep lambda]]` | The `while` expression is discussed in [Control Flow](https://github.com/PizzasBear/KashLang/wiki/Control-Flow).
 `neg` | `[['n int float]]` | Returns negative `n`.
 `not` | `[['b bool]]` | Returns not `b`.
 `mul` | `[['a int uint float] ['b int uint float]]` | Multiplies `a` and `b`.
