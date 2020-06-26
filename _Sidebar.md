@@ -1,11 +1,13 @@
 # Kash
 [Home](https://github.com/PizzasBear/KashLang/wiki)
 ## Learn Kash
-[Function Calls](https://github.com/PizzasBear/KashLang/wiki/Function-Calls)
+- [Function Calls](https://github.com/PizzasBear/KashLang/wiki/Function-Calls)
 
-[Data Types](https://github.com/PizzasBear/KashLang/wiki/Data-Types)
+- [Data Types](https://github.com/PizzasBear/KashLang/wiki/Data-Types)
 
-[Variables](https://github.com/PizzasBear/KashLang/wiki/Varaibles)
+- [Variables](https://github.com/PizzasBear/KashLang/wiki/Varaibles)
 
-[Scopes](https://github.com/PizzasBear/KashLang/wiki/Scopes)
+- [Scopes](https://github.com/PizzasBear/KashLang/wiki/Scopes)
+
+- [Lambdas](https://github.com/PizzasBear/KashLang/wiki/Lambdas)
 
