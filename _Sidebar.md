@@ -3,7 +3,7 @@
 ## Learn Kash
 - [Function Calls](https://github.com/PizzasBear/KashLang/wiki/Function-Calls)
 - [Data Types](https://github.com/PizzasBear/KashLang/wiki/Data-Types)
-- [Variables](https://github.com/PizzasBear/KashLang/wiki/Varaibles)
+- [Variables](https://github.com/PizzasBear/KashLang/wiki/Variables)
 - [Scopes](https://github.com/PizzasBear/KashLang/wiki/Scopes)
 - [Lambdas](https://github.com/PizzasBear/KashLang/wiki/Lambdas)
 - [Control Flow](https://github.com/PizzasBear/KashLang/wiki/Control-Flow)
